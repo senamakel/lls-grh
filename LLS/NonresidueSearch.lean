@@ -1,7 +1,7 @@
 import LLS.Nonresidue
 
 /-!
-# Executable search for the least quadratic nonresidue
+# Executable search for the least quadratic non-residue
 
 For a prime modulus, Euler's criterion identifies the nonsquares. The search checks candidates
 in increasing order and stops at the first match. Under GRH, Corollary 1.2 supplies a witness
@@ -27,7 +27,7 @@ private def searchFrom (p start : ℕ) : ℕ → Option ℕ
 def findNonresidueUpTo (p bound : ℕ) : Option ℕ :=
   searchFrom p 2 (bound - 1)
 
-/-- Return the first quadratic nonresidue within the squared bit-length bound for a prime modulus. -/
+/-- Return the first quadratic non-residue within the squared bit-length bound for a prime modulus. -/
 def findNonresidue (p : ℕ) : Option ℕ :=
   findNonresidueUpTo p (nonresidueSearchBound p)
 
