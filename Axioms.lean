@@ -3,6 +3,8 @@ import LLS
 /-! Axiom audit for the headline theorems (`lake env lean Axioms.lean`). -/
 
 #print axioms LLS.leastNonresidueBelowLogSq_of_GRH
+#print axioms LLS.findNonresidueUpTo_spec
+#print axioms LLS.findNonresidue_spec_of_GRH
 #print axioms LLS.bach_of_GRH
 #print axioms LLS.leastNonresidue_of_GRH
 #print axioms LLS.miller_of_GRH
